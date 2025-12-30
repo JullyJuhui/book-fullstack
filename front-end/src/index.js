@@ -1,12 +1,11 @@
-import React from 'react';
 import ReactDOM from 'react-dom/client';
-import './index.css';
+import { BrowserRouter } from 'react-router';
 import App from './App';
+import 'bootstrap/dist/css/bootstrap.min.css'
 
 const root = ReactDOM.createRoot(document.querySelector('#root'));
 root.render(
-  //프레그먼트 생략 가능?
-  <> 
+  <BrowserRouter>
     <App />
-  </>
+  </BrowserRouter>
 );
